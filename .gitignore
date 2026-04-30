@@ -1,0 +1,33 @@
+.
+__pycache__
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+
+# Dataset (face images - private)
+dataset/
+
+# Trained models
+trainer/
+*.yml
+*.json
+
+# Attendance records
+attendance/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
